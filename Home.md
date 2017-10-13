@@ -1,4 +1,4 @@
-Welcome to the samba-action-calculator wiki!
+Welcome to the Samba Action Calculator for iOS wiki!
 
 This repository is for the iOS version of Samba Action Calculator, based on the original [Samba Action Calculator tool by Elyoukey](http://elyoukey.com/sac/) and the initial code drop was donated by David Dawnay which consists of his [previous iOS version](https://itunes.apple.com/us/app/samba-action-calculator/id574482173?ls=1&mt=8).
 
